@@ -233,3 +233,19 @@
     }
 
     let touchStartX = 0;
+const sliderBox = document.getElementById("sliderBox");
+    sliderBox.addEventListener("touchstart", e => {
+      touchStartX = e.changedTouches[0].screenX;
+    }, { passive: true });
+
+    sliderBox.addEventListener("touchend", e => {
+      const touchEndX = e.changedTouches[0].screenX;
+      if (touchEndX < touchStartX - 35) nextSlide();
+      if (touchEndX > touchStartX + 35) prevSlide();
+    }, { passive: true });
+
+    renderThumbs();
+    showSlide(1);
+  </script>
+</body>
+</html>
