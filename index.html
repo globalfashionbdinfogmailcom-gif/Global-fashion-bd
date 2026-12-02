@@ -8,48 +8,11 @@
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: sans-serif; }
     body { background: #f3f4f6; color: #1f2937; padding-bottom: 40px; }
     .container { max-width: 520px; margin: 0 auto; padding: 12px; }
-    .header {
-      background: #4a0610;
-      color: #fff;
-      padding: 18px 16px;
-      border-radius: 14px;
-      margin-bottom: 12px;
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
-    .header-logo {
-      width: 68px;
-      height: 68px;
-      border-radius: 50%;
-      background: #ffffff;
-      color: #4a0610;
-      border: 3px solid #d4af37;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 26px;
-      font-weight: 800;
-      letter-spacing: 1px;
-      flex-shrink: 0;
-    }
-    .header-text {
-      flex: 1;
-      text-align: left;
-    }
-    .header h1 {
-      font-size: 24px;
-      margin-bottom: 6px;
-      color: #ffffff;
-      font-weight: 700;
-      line-height: 1.25;
-    }
-    .header p {
-      font-size: 13px;
-      color: #2563eb;
-      font-weight: 700;
-      line-height: 1.45;
-    }
+    .header { background: #4a0610; color: #fff; padding: 18px 16px; border-radius: 14px; margin-bottom: 12px; display: flex; align-items: center; gap: 14px; }
+    .header-logo { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; border: 2px solid #d4af37; background: #4a0610; flex-shrink: 0; display: block; }
+    .header-text { flex: 1; text-align: left; }
+    .header h1 { font-size: 24px; margin-bottom: 6px; color: #ffffff; font-weight: 700; line-height: 1.25; }
+    .header p { font-size: 13px; color: #2563eb; font-weight: 600; line-height: 1.45; }
     .policy-box { background: #fff; border-left: 4px solid #dc2626; border-radius: 8px; padding: 14px; margin-bottom: 14px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
     .policy-title { color: #b91c1c; font-weight: bold; font-size: 16px; margin-bottom: 10px; }
     .policy-item { margin-bottom: 10px; font-size: 13px; line-height: 1.5; }
@@ -91,29 +54,18 @@
 <body>
   <div class="container">
     <div class="header">
-      <div class="header-logo">GF</div>
+      <img src="logopng" alt="গ্লোবাল ফ্যাশন বিডি লোগো" class="header-logo" />
       <div class="header-text">
         <h1>গ্লোবাল ফ্যাশন বিডি</h1>
         <p>প্রিমিয়াম শাড়ি কালেকশন — প্রতিটি শাড়ির সাথে কমপ্লিট রেডি ব্লাউজ ফিটিংসহ</p>
       </div>
     </div>
-
     <div class="policy-box">
       <div class="policy-title">বিশেষ ৩৫% ডিসকাউন্ট অফার ও অর্ডার নীতিমালা</div>
-      <div class="policy-item">
-        <strong>৩৫% ছাড় ও কম্বো মূল্য</strong>
-        রেগুলার প্রাইস ৳১,৫৩৭ থেকে ৩৫% ছাড়ে ১টি শাড়ি ৳৯৯৯ | ২টি একত্রে ৳১,৮৯৯ | ৩টি একত্রে ৳২,৮৯৯
-      </div>
-      <div class="policy-item">
-        <strong>অগ্রিম ডেলিভারি চার্জ (সিরিয়াস কাস্টমার যাচাই)</strong>
-        ১টিতে ৳১৫০ | ২টিতে ৳৩০০ | ৩টিতে ৳৪০০ — বুকিং লক করতে বিকাশ সেন্ড মানি (01351516231) পাঠাতে হবে
-      </div>
-      <div class="policy-item">
-        <strong>কমপ্লিট ব্লাউজ ও কুরিয়ার মেমো</strong>
-        প্রতি শাড়ির সাথে রেডি ব্লাউজ সাইজ অনুযায়ী ফিটিং করে দেওয়া হয়; পার্সেল চেক সুবিধা ও কুরিয়ার স্লিপসহ বুকিং মেমো পাঠানো হয়
-      </div>
+      <div class="policy-item"><strong>৩৫% ছাড় ও কম্বো মূল্য</strong>রেগুলার প্রাইস ৳১,৫৩৭ থেকে ৩৫% ছাড়ে ১টি শাড়ি ৳৯৯৯ | ২টি একত্রে ৳১,৮৯৯ | ৩টি একত্রে ৳২,৮৯৯</div>
+      <div class="policy-item"><strong>অগ্রিম ডেলিভারি চার্জ (সিরিয়াস কাস্টমার যাচাই)</strong>১টিতে ৳১৫০ | ২টিতে ৳৩০০ | ৩টিতে ৳৪০০ — বুকিং লক করতে বিকাশ সেন্ড মানি (01351516231) পাঠাতে হবে</div>
+      <div class="policy-item"><strong>কমপ্লিট ব্লাউজ ও কুরিয়ার মেমো</strong>প্রতি শাড়ির সাথে রেডি ব্লাউজ সাইজ অনুযায়ী ফিটিং করে দেওয়া হয়; পার্সেল চেক সুবিধা ও কুরিয়ার স্লিপসহ বুকিং মেমো পাঠানো হয়</div>
     </div>
-
     <div class="card">
       <div class="slider-wrap" id="sliderBox">
         <span class="badge">৩৫% ছাড়</span>
@@ -122,43 +74,23 @@
         <button type="button" class="arrow-btn arrow-prev" onclick="prevSlide()">‹</button>
         <button type="button" class="arrow-btn arrow-next" onclick="nextSlide()">›</button>
       </div>
-
       <div class="help-text">নিচের ছোট ছবিতে চাপ দিন বা বড় ছবিতে আঙুল দিয়ে ঠেলে/স্লাইড করে ছবি পাল্টান — বড় করে দেখতে নিচের বাটনে চাপ দিন</div>
-
       <div class="thumbs" id="thumbsBox"></div>
-
       <div class="prod-title" id="prodTitle">শাড়ি কালেকশন ০১</div>
       <div class="prod-sub">✓ কমপ্লিট রেডি ব্লাউজসহ (সাইজ অনুযায়ী ফিটিং)</div>
-      <div class="price-row">
-        <span class="old-price">৳১,৫৩৭</span>
-        <span class="new-price">৳৯৯৯</span>
-      </div>
+      <div class="price-row"><span class="old-price">৳১,৫৩৭</span><span class="new-price">৳৯৯৯</span></div>
       <div class="combo-info">১টি ৳৯৯৯ | ২টি ৳১,৮৯৯ | ৩টি ৳২,৮৯৯ — অগ্রিম ডেলিভারি চার্জ: ১টিতে ৳১৫০, ২টিতে ৳৩০০, ৩টিতে ৳৪০০ (বিকাশ 01351516231)</div>
-
       <button type="button" class="btn btn-order" onclick="selectOrder()">অর্ডার করুন</button>
       <a id="waLink" class="btn btn-wa" href="https://wa.me/8801898697262" target="_blank" rel="noopener">WhatsApp-এ অর্ডার করুন</a>
       <button type="button" class="btn btn-zoom" onclick="openFullView()">ফুল ছবি দেখুন</button>
     </div>
-
     <div class="order-box" id="order-form">
       <h2>অর্ডার ফর্ম</h2>
       <form onsubmit="sendOrderToWhatsApp(event)">
-        <div class="field">
-          <label for="custName">আপনার নাম</label>
-          <input id="custName" type="text" placeholder="নাম লিখুন" required />
-        </div>
-        <div class="field">
-          <label for="custPhone">মোবাইল নম্বর</label>
-          <input id="custPhone" type="tel" placeholder="01XXXXXXXXX" required />
-        </div>
-        <div class="field">
-          <label for="custAddress">সম্পূর্ণ ঠিকানা</label>
-          <textarea id="custAddress" rows="2" placeholder="গ্রাম/রোড, থানা, জেলা" required></textarea>
-        </div>
-        <div class="field">
-          <label for="selectedItem">সিলেক্ট করা শাড়ি</label>
-          <input id="selectedItem" type="text" value="শাড়ি কালেকশন ০১ (saree1.jpg)" readonly />
-        </div>
+        <div class="field"><label for="custName">আপনার নাম</label><input id="custName" type="text" placeholder="নাম লিখুন" required /></div>
+        <div class="field"><label for="custPhone">মোবাইল নম্বর</label><input id="custPhone" type="tel" placeholder="01XXXXXXXXX" required /></div>
+        <div class="field"><label for="custAddress">সম্পূর্ণ ঠিকানা</label><textarea id="custAddress" rows="2" placeholder="গ্রাম/রোড, থানা, জেলা" required></textarea></div>
+        <div class="field"><label for="selectedItem">সিলেক্ট করা শাড়ি</label><input id="selectedItem" type="text" value="শাড়ি কালেকশন ০১ (saree1.jpg)" readonly /></div>
         <div class="field">
           <label for="qtySelect">পরিমাণ ও ডেলিভারি চার্জ</label>
           <select id="qtySelect">
@@ -171,28 +103,18 @@
       </form>
     </div>
   </div>
-
   <div class="modal-bg" id="fullViewModal">
-    <div class="modal-top">
-      <span id="modalCaption">শাড়ি কালেকশন ০১</span>
-      <button type="button" class="close-modal" onclick="closeFullView()">বন্ধ করুন ✕</button>
-    </div>
+    <div class="modal-top"><span id="modalCaption">শাড়ি কালেকশন ০১</span><button type="button" class="close-modal" onclick="closeFullView()">বন্ধ করুন ✕</button></div>
     <img id="modalImg" src="saree1.jpg" alt="বড় ছবি" />
   </div>
-
   <script>
     const totalImages = 20;
     let currentIndex = 1;
-
     function toBanglaNum(num) {
       const bnDigits = ["০", "১", "২", "৩", "৪", "৫", "৬", "৭", "৮", "৯"];
       return String(num).replace(/\d/g, d => bnDigits[Number(d)]);
     }
-
-    function padTwo(num) {
-      return String(num).padStart(2, "0");
-    }
-
+    function padTwo(num) { return String(num).padStart(2, "0"); }
     function renderThumbs() {
       const thumbsBox = document.getElementById("thumbsBox");
       thumbsBox.innerHTML = "";
@@ -205,43 +127,27 @@
         thumbsBox.appendChild(img);
       }
     }
-
     function showSlide(index) {
       if (index < 1) index = totalImages;
       if (index > totalImages) index = 1;
       currentIndex = index;
-
       const fileName = `saree${currentIndex}.jpg`;
       const label = `শাড়ি কালেকশন ${toBanglaNum(padTwo(currentIndex))}`;
-
       document.getElementById("mainImage").src = fileName;
       document.getElementById("slideCounter").textContent = `${toBanglaNum(currentIndex)} / ${toBanglaNum(totalImages)}`;
       document.getElementById("prodTitle").textContent = label;
       document.getElementById("selectedItem").value = `${label} (${fileName})`;
-      document.getElementById("waLink").href =
-        "https://wa.me/8801898697262?text=" + encodeURIComponent(`আসসালামু আলাইকুম, আমি "${label} (${fileName})" অর্ডার করতে চাই।`);
-
-      const allThumbs = document.querySelectorAll(".thumb-img");
-      allThumbs.forEach((el, idx) => {
-        el.classList.toggle("active", idx + 1 === currentIndex);
-      });
+      document.getElementById("waLink").href = "https://wa.me/8801898697262?text=" + encodeURIComponent(`আসসালামু আলাইকুম, আমি "${label} (${fileName})" অর্ডার করতে চাই।`);
+      document.querySelectorAll(".thumb-img").forEach((el, idx) => { el.classList.toggle("active", idx + 1 === currentIndex); });
     }
-
-    function nextSlide() {
-      showSlide(currentIndex + 1);
-    }
-
-    function prevSlide() {
-      showSlide(currentIndex - 1);
-    }
-
+    function nextSlide() { showSlide(currentIndex + 1); }
+    function prevSlide() { showSlide(currentIndex - 1); }
     function selectOrder() {
       const fileName = `saree${currentIndex}.jpg`;
       const label = `শাড়ি কালেকশন ${toBanglaNum(padTwo(currentIndex))}`;
       document.getElementById("selectedItem").value = `${label} (${fileName})`;
       document.getElementById("order-form").scrollIntoView({ behavior: "smooth" });
     }
-
     function openFullView() {
       const fileName = `saree${currentIndex}.jpg`;
       const label = `শাড়ি কালেকশন ${toBanglaNum(padTwo(currentIndex))}`;
@@ -249,11 +155,7 @@
       document.getElementById("modalCaption").textContent = `${label} (${toBanglaNum(currentIndex)} / ${toBanglaNum(totalImages)})`;
       document.getElementById("fullViewModal").classList.add("show");
     }
-
-    function closeFullView() {
-      document.getElementById("fullViewModal").classList.remove("show");
-    }
-
+    function closeFullView() { document.getElementById("fullViewModal").classList.remove("show"); }
     function sendOrderToWhatsApp(e) {
       e.preventDefault();
       const name = document.getElementById("custName").value.trim();
@@ -261,33 +163,19 @@
       const address = document.getElementById("custAddress").value.trim();
       const item = document.getElementById("selectedItem").value.trim();
       const qty = document.getElementById("qtySelect").value;
-
-      const msg =
-        `নতুন শাড়ি অর্ডার:\n` +
-        `আইটেম: ${item}\n` +
-        `প্যাকেজ: ${qty}\n` +
-        `নাম: ${name}\n` +
-        `ফোন: ${phone}\n` +
-        `ঠিকানা: ${address}\n` +
-        `বিকাশ সেন্ড মানি নম্বর: 01351516231`;
-
+      const msg = `নতুন শাড়ি অর্ডার:\nআইটেম: ${item}\nপ্যাকেজ: ${qty}\nনাম: ${name}\nফোন: ${phone}\nঠিকানা: ${address}\nবিকাশ সেন্ড মানি নম্বর: 01351516231`;
       window.open("https://wa.me/8801898697262?text=" + encodeURIComponent(msg), "_blank");
     }
-
     let touchStartX = 0;
     const sliderBox = document.getElementById("sliderBox");
-    sliderBox.addEventListener("touchstart", e => {
-      touchStartX = e.changedTouches[0].screenX;
-    }, { passive: true });
-
+    sliderBox.addEventListener("touchstart", e => { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
     sliderBox.addEventListener("touchend", e => {
       const touchEndX = e.changedTouches[0].screenX;
       if (touchEndX < touchStartX - 35) nextSlide();
       if (touchEndX > touchStartX + 35) prevSlide();
     }, { passive: true });
-
     renderThumbs();
     showSlide(1);
   </script>
 </body>
-          </html>
+</html>
